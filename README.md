@@ -7,6 +7,7 @@
 **Full-Stack Developer** passionate about building **AI-powered products** that solve real problems.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://varadadeekshitha.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/varadadeekshitha/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/varada2404-web)
 [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/jcZG8zgjFi/)
 [![CodeChef](https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white)](https://www.codechef.com/users/varadadeekshi)
@@ -77,7 +78,7 @@
 
 | Project | What it does | Tech | Repo |
 |---|---|---|---|
-| 🧠 NeuroLearn AI | AI-powered adaptive LMS with quiz generation and personalized learning paths | Django, React, FastAPI | 🚧 In Progress |
+| �� NeuroLearn AI | AI-powered adaptive LMS with quiz generation and personalized learning paths | Django, React, FastAPI | 🚧 In Progress |
 | 🩺 [Medilens](https://github.com/varada2404-web/medilens) | Manage prescriptions, track appointments, and get AI-powered health insights | Node.js, OpenAI | ✅ [Code](https://github.com/varada2404-web/medilens) |
 | 🎙️ [Speech-to-Text Translator](https://github.com/varada2404-web/speech-to-text-translator) | Speech to text with multi-language translation and text-to-speech output | JavaScript, Web Speech API | ✅ [Code](https://github.com/varada2404-web/speech-to-text-translator) |
 
